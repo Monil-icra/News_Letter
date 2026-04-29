@@ -1,0 +1,42 @@
+{
+  "workbook_path":  "C:\\code\\NewsLetter\\ICRA Analytics Daily Dossier_27 Apr 2026.xlsx",
+  "pdf_sheets": ["Pg 1", "Pg 2", "Pg 3", "Pg 4"],
+
+  "Pg 2": {
+    "textboxes": {
+      "equity": {
+        "keywords": ["sensex", "nifty"]
+      },
+      "Debt": {
+        "keywords": []
+      },
+      "word_found" : ["Yield"]
+    },
+    "Table_name" : "Top 5 Traded G - Sec",
+    "Table_headers" : {
+      "Security" : "Security",
+      "voloum" :  "Volume (Rs. Cr.)",
+      "closing_yield"  : "Closing Yield",
+      "change_in_bps" : "Change in BPS"
+    } 
+  },
+
+  "Pg 3": {
+    "delete_shapes": [
+      "Textbox 8",
+      "Group 29",
+      "Picture 5"
+    ],
+"auto_delete_headers": [
+      "Date",
+      "Bank Name",
+      "Fixed deposit",
+      "Tenure",
+      "Interest Rate"
+    ],
+    "input_path": "C:\\code\\NewsLetter\\input\\ICRA Analytics Daily Dossier_24 Apr 2026.xlsx",
+    "Ratings":[
+        "Date",	"COMPANY NAME",		"OLD RATING",	"NEW RATING",		"Instrument",		"ST/LT",	"RATING AGENCY",	"RATING UPDATE"
+    ]
+  }
+}
